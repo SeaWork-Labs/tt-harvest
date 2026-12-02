@@ -1,0 +1,4 @@
+{
+  "releaseVersion": "1.0.0",
+  "description": "TikTok公开数据采集接口（只读）：作品详情、视频评论、博主作品、关键词搜视频，批量抓取并输出原始结构化JSON，作为海外选题、舆情、竞品、榜单等下游分析的数据底座。触发词：TikTok数据采集、TikTok评论抓取、TikTok批量采集、tiktok harvest、tiktok data collection。"
+}
